@@ -1,4 +1,4 @@
-# 👋 ¡Hola! Soy Jhonatan Camilo Corredor Silva
+# 👋 ¡Hola! Soy Camilo Corredor
 
 💻 **Full Stack Developer** | React, Next.js, Nest.js, PostgreSQL  
 🚀 Apasionado por crear soluciones escalables y eficientes  
